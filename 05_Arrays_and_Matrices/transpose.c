@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    int n, i, j;
+    int matrix[100][100];
+
+    scanf("%d", &n);
+
+    // Read the matrix
+    for (i = 0; i < n; i++) {
+        for (j = 0; j < n; j++) {
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Print the transpose
+    for (i = 0; i < n; i++) {
+        for (j = 0; j < n; j++) {
+            printf("%d", matrix[j][i]);
+            if (j < n - 1)
+                printf(" ");
+        }
+        printf(" \n");
+    }
+
+    return 0;
+}
